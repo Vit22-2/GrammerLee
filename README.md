@@ -1,4 +1,4 @@
-# GrammarLee: Comparative Analysis of N-Gram and Autoregressive Transformer Models for Text Prediction
+# GrammerLee: Comparative Analysis of N-Gram and Autoregressive Transformer Models for Text Prediction
 
 Compares a trigram language model (Laplace and Kneser-Ney smoothing) with
 pretrained GPT-2 on WikiText-2, using test-set perplexity normalised per word so
